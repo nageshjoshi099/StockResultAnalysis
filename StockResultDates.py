@@ -31,7 +31,6 @@ HEADERS = {
 s = requests.Session()   
 s.get(PAGE_URL, headers=HEADERS, timeout=10)
 time.sleep(0.5)
-print("hi")
 
 #%%
 # Define a function to get stock result dates
@@ -60,7 +59,6 @@ def get_stock_result_dates(url: str) -> list:
 df["Result_Dates"] = df["API_URL"].apply(get_stock_result_dates)
 
 df.to_csv("Stock_Symbol_API_URLs.csv", index=False, encoding="cp1252")
-print("hello")
 
 # %%
 
